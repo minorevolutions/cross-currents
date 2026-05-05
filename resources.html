@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="our mothers gardens.css">
+</head>
+<body>
+
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Fade in the content
+    document.body.style.opacity = '1';
+
+    // Add inverted class after a delay
+    setTimeout(function() {
+        document.body.classList.add('inverted');
+    }, 100); // Adjust the delay (in milliseconds) as needed
+
+    // Function to calculate the contrast ratio between two colors
+    function getContrastRatio(color1, color2) {
+        // Convert hex color to RGB
+        var hexToRgb = function(hex) {
+            var r = parseInt(hex.substring(1, 3), 16);
+            var g = parseInt(hex.substring(3, 5), 16);
+            var b = parseInt(hex.substring(5, 7), 16);
+            return [r, g, b];
+        };
+
+        // Get RGB values for both colors
+        var rgb1 = hexToRgb(color1);
+        var rgb2 = hexToRgb(color2);
+
+        // Calculate luminance for each color
+        var lum1 = 0.2126 * rgb1[0] + 0.7152 * rgb1[1] + 0.0722 * rgb1[2];
+        var lum2 = 0.2126 * rgb2[0] + 0.7152 * rgb2[1] + 0.0722 * rgb2[2];
+
+        // Calculate contrast ratio
+        var contrast = (Math.max(lum1, lum2) + 0.05) / (Math.min(lum1, lum2) + 0.05);
+        return contrast;
+    }
+
+    // Adjust link text color based on background color
+    var linkedText = document.querySelectorAll('a');
+    linkedText.forEach(function(link) {
+        link.addEventListener('mouseover', function() {
+            var bgColor = window.getComputedStyle(document.body).getPropertyValue('background-color');
+            var contrastRatio = getContrastRatio(bgColor, '#000000'); // Default text color
+            if (contrastRatio < 4.5) { // Minimum contrast ratio for normal text
+                link.style.color = '#000000'; // Change text color to black for better contrast
+            }
+        });
+        link.addEventListener('mouseout', function() {
+            link.style.color = ''; // Reset text color to default
+        });
+    });
+});
+
+
+    document.addEventListener('DOMContentLoaded', function() {
+        // Fade in the content
+        document.body.style.opacity = '1';
+    
+        // Add inverted class after a delay
+        setTimeout(function() {
+            document.body.classList.add('inverted');
+        }, 100); // Adjust the delay (in milliseconds) as needed
+    });
+    
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+    
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+          panel.style.maxHeight = null;
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        } 
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+    // Function to generate a random shade of green in hexadecimal format
+    function getRandomGreenColor() {
+        var greenValue = Math.floor(Math.random() * 256);
+        var greenHex = greenValue.toString(16);
+        if (greenHex.length < 2) {
+            greenHex = "0" + greenHex;
+        }
+        var color = "#00" + greenHex + "00";
+        return color;
+    }
+
+    // Select all elements with the class "change-color"
+    var elements = document.querySelectorAll('.change-color');
+
+    // Loop through each element and add event listeners
+    elements.forEach(function(element) {
+        element.addEventListener('mouseover', function() {
+            var randomGreenColor = getRandomGreenColor();
+            document.body.style.backgroundColor = randomGreenColor;
+        });
+
+        element.addEventListener('mouseout', function() {
+            document.body.style.backgroundColor = '#2a2a2a'; // Reset to white
+        });
+    });
+});
+
+
+
+    </script>
+    <!--menu-->
+    <button class="menu-toggle"><a href="index.html">&#9638;</a></button>
+    <center><p class="largest-text">More Resources</p></center>
+       <!--grid-->
+       <hr>
+       <div class="big-margin">
+        <h7>A Primer on Black Feminisms</h7><br>
+        <small>The Black feminist tradition is a political and social movement addressing the complex oppression faced by Black women. This tradition defies simple definition and embraces a multi-dimensional approach to liberation. The following books and essays offer an introductory exploration of the subject and areas of thought.</small><br><br>
+        <p><a href="https://arena-attachments.s3.amazonaws.com/8675040/180f7043f560d9f46b5ef4c1f74c537a.pdf?1599970461" class="change-color">Sweat</a> by Zora Neale Hurston (1926)<br>
+        <a href="https://arena-attachments.s3.amazonaws.com/7656082/76dd436a7c2c200153dcc2ca7d979e3d.pdf?1592067444" class="change-color">Tell My Horse</a> by Zora Neale Hurston (1938)<br>
+        <a href="https://arena-attachments.s3.amazonaws.com/7634967/3066a770a8867d229d2ddd284e536fd3.pdf?1591905802" class="change-color">Their Eyes Were Watching God</a> by Zora Neale Hurston (1937)<br>
+        <a href="https://drive.google.com/file/d/1S-XK2rePHbDO9kxS7OwfEF2p1WAgP0FK/view?usp=sharing" class="change-color">On The Right To Self-determination For The Negro People In The Black Belt</a> by Claudia Jones (1946)<br>
+        <a href="https://drive.google.com/file/d/1Aj_Fqk2PEvHJwprguS3p0-ZgAD1k6CUQ/view?usp=sharing" class="change-color">The Collected Poems of Nikki Giovanni</a> by Nikki Giovanni (1968)<br>
+        <a href="https://memberfiles.freewebs.com/36/26/43092636/documents/Bluest%20Eye,%20The%20-%20Toni%20Morrison.pdf" class="change-color">The Bluest Eye</a> by Toni Morrison (1970)<br>
+        <a href="https://www.are.na/block/7486691" class="change-color">Black Woman’s Manifesto</a> by Third World Women's Alliance (1970-75)<br>
+        <a href="https://www.are.na/block/6103465" class="change-color">The Black Woman’s Role in a Community of Slaves</a> by Angela Davis (1971)<br>
+        <a href="https://www.are.na/block/2426514" class="change-color">Reflections on the Black Woman's Role in the Community of Slaves</a> by Angela Davis (1972) <br>
+        <a href="https://arena-attachments.s3.amazonaws.com/5055627/77d37d11448d363aaa73d9d513505f13.pdf?1568841032" class="change-color">Looking for Zora</a> by Alice Walker (1975)<br>
+        <a href="https://www.are.na/block/1798656" class="change-color">Me gritaron negra</a> by Victoria Santa Cruz (1978)<br>
+        <a href="https://drive.google.com/file/d/13j15gwh_34GijwGlJhnQEsxSFvIqGeo_/view" class="change-color">Age, Race, Class, Sex</a> by Audre Lorde (1980)<br>
+        <a href="https://drive.google.com/file/d/1LVeNCGFL4keAL2bU-GmNo3AjKFHTue7f/view" class="change-color">This Bridge Called My Back</a> edited by Cherrie Moraga and Gloria Anzaldua (1981)<br>
+        <a href="https://arena-attachments.s3.amazonaws.com/2425533/0229f38bc192bca0819263d3ca14f604.pdf?1531509007" class="change-color">Aint I a Woman</a> by bell hooks (1982)<br>
+        <a href="https://arena-attachments.s3.amazonaws.com/2426521/befdda0e3a0e4eeaa12f515f5b31e862.pdf?1531511296" class="change-color">The Master's Tools Will Never Dismantle the Master's House</a> by Audre Lorde (1984)<br>
+        <a href="https://drive.google.com/file/d/1FLiYLwHWafCCLmN-Ysp0jTNoetC-RLaT/view?usp=sharing" class="change-color">Feminist Theory: From Margin to Center</a> by bell hooks (1984)<br>
+        <a href="" class="change-color">Beloved</a> by Toni Morrison (1987)<br>
+        <a href="http://www.oregoncampuscompact.org/uploads/1/3/0/4/13042698/patricia_hill_collins_black_feminist_thought_in_the_matrix_of_domination.pdf" class="change-color">Black Feminist Thought Through the Matrix of Domination</a> by Patricia Hill Collins (1990)<br>
+        <a href="https://www.are.na/block/2680875" class="change-color">Mapping the Margins </a>by Kimberly Crenshaw (1994)<br>
+        <a href="https://drive.google.com/file/d/1B5PCjtLcjgcRkKf98Kb8RNaVhbtAH76O/view?usp=sharing" class="change-color">The Complete Collection of Poems</a> by Maya Angelou (1994)<br>
+        <a href="https://drive.google.com/file/d/1sprtrqhkOxPPZlFEzJiv2KVf2k9inuSy/view?usp=sharing" class="change-color">Krik? Krak!</a> By Edwidge Dandicat (1995)<br>
+        <a href="https://drive.google.com/file/d/10B3jTH_aO1QQnYKvMImq3rrZ-04y_yjJ/view?usp=sharing" class="change-color">The Womanist Reader</a> by Layli Phillips (2006)<br>
+        <a href="https://arena-attachments.s3.amazonaws.com/5573040/94cf8a2754ac841a821f6a692f8f95ab.pdf?1574618112" class="change-color">An Interview with Toni Morrison</a> (2007)<br>
+        <a href="https://drive.google.com/drive/u/0/folders/1NfVb6YTGfaAO22HAjppB6w7mnSKAvPMS" class="change-color">Triangular Road: A Memoir</a> by Paule Marshall (2009)<br>
+        <a href="https://arena-attachments.s3.amazonaws.com/8075522/dfd133e00291e2b3aaaf83d5bd1eebf1.pdf?1595337469" class="change-color">For Black Girls Considering Womanism Because Feminism Is Not Enuf.</a> Bilphena Yahwon &amp; Nnennaya Amuchie (2018)<br>
+        <a href="https://www.are.na/block/3624965" class="change-color">What We Can Learn From the Black Feminists of the Combahee River Collective</a> by Keeanga-Yamahtta Taylor (2018) <br>
+        <a href="https://www.nypl.org/blog/2018/06/29/black-feminism-introductory-research-guide" class="change-color">Black Feminism Introductory Research Guide</a> (2018)<br>
+        <a href="https://www.are.na/block/4253506" class="change-color">Radical Black Women of Harlem Tour</a>, Asha Futterman and Mariame Kaba (2019)<br>
+        <a href="https://www.are.na/block/4342985" class="change-color">Black Feminist Politics from Kennedy to Trump</a> by Duchess Harris (2019)<br>
+        <a href="https://www.are.na/block/2211805" class="change-color">Why Black Feminism &amp; Womanism</a> Author Once Known<br></p>
+    <br><br>
+    <center><h1>◦</h1></center>
+    </div>
+</body>
+</html>

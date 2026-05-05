@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <link rel="stylesheet" href="our mothers gardens.css">
+<title>cross-currents | authors</title> 
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<button class="menu-toggle"><a href="grid.html">&#9638;</a></button>
+<center><p class="largest-text">Authors</p></center>
+   <hr>
+  <!--grid-->
+  <div class="grid">
+    <div class="box" id="box1">
+        <div class="name">Adjoa Armah</div>
+        <div class="bio" id="bio1">This is the bio for Box 1.</div>
+    </div>
+    <div class="box" id="box2">
+        <div class="name">Adrienne Brown</div>
+        <div class="bio" id="bio2">This is the bio for Box 2.</div>
+    </div>
+    <div class="box" id="box3">
+        <div class="name">Alexis Pauline Gumbs</div>
+        <div class="bio" id="bio3">This is the bio for Box 3.</div>
+    </div>
+</div>
+
+<hr>
+
+<script>
+console.log("Script is running");
+
+document.addEventListener("DOMContentLoaded", function() {
+    var boxes = document.querySelectorAll('.box');
+
+    boxes.forEach(function(box) {
+        var name = box.querySelector('.name');
+        var bio = box.querySelector('.bio');
+
+        // Add event listener for mouseover
+        box.addEventListener('mouseover', function() {
+            // Hide the name
+            name.style.display = 'none';
+            // Show the bio
+            bio.style.display = 'block';
+        });
+
+        // Add event listener for mouseout to revert changes
+        box.addEventListener('mouseout', function() {
+            // Show the name
+            name.style.display = 'block';
+            // Hide the bio
+            bio.style.display = 'none';
+        });
+
+        // Add event listener for mouseover to change text color based on background color
+        box.addEventListener('mouseover', function() {
+            // Get the background color of the box
+            var backgroundColor = getComputedStyle(box).backgroundColor;
+            // Check the brightness of the background color
+            var brightness = getBrightness(backgroundColor);
+            // Set the text color based on brightness
+            name.style.color = brightness > 128 ? '#000' : '#FFF';
+            bio.style.color = brightness > 128 ? '#000' : '#FFF';
+        });
+    });
+});
+
+// Function to calculate the brightness of a color
+function getBrightness(color) {
+    var rgb = color.match(/\d+/g);
+    var brightness = (rgb[0] * 299 + rgb[1] * 587 + rgb[2] * 114) / 1000;
+    return brightness;
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+            var boxes = document.querySelectorAll('.box');
+
+            boxes.forEach(function(box) {
+                // Add event listener for mouseover
+                box.addEventListener('mouseover', function() {
+                    // Generate random color
+                    var randomColor = getRandomColor();
+                    // Apply the random color to the box background
+                    box.style.backgroundColor = randomColor;
+                });
+
+                // Add event listener for mouseout to reset color
+                box.addEventListener('mouseout', function() {
+                    // Reset background color to transparent
+                    box.style.backgroundColor = 'transparent';
+                });
+            });
+
+            // Function to generate a random color in hexadecimal format
+            function getRandomColor() {
+                var letters = '0123456789ABCDEF';
+                var color = '#';
+                for (var i = 0; i < 6; i++) {
+                    color += letters[Math.floor(Math.random() * 16)];
+                }
+                return color;
+            }
+        });
+
+
+
+document.addEventListener('DOMContentLoaded', function() {
+  // Fade in the content
+  document.body.style.opacity = '1';
+
+  // Add inverted class after a delay
+  setTimeout(function() {
+      document.body.classList.add('inverted');
+  }, 2000);
+});
+
+</script>
+</body>
+</html>

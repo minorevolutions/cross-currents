@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="our mothers gardens.css">
+</head>
+<body>
+
+    <script>document.addEventListener('DOMContentLoaded', function() {
+        // Fade in the content
+        document.body.style.opacity = '1';
+    
+        // Add inverted class after a delay
+        setTimeout(function() {
+            document.body.classList.add('inverted');
+        }, 2000); // Adjust the delay (in milliseconds) as needed
+    });
+    
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+    
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+          panel.style.maxHeight = null;
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        } 
+      });
+    }
+    
+    </script>
+    <!--menu-->
+    <button class="menu-toggle"><a href="index.html">&#9638;</a></button>
+    <br><br><br><br><br><br><br><br><center><p class="large-text">you and me, we got more yesterday than anybody. we need some kind of tomorrow.</p>
+    <br>— toni morrison</center>
+</body>
+</html>

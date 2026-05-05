@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cross-currents | about</title>
+    <link rel="stylesheet" href="our mothers gardens.css">
+</head>
+<body>
+
+    <script>document.addEventListener('DOMContentLoaded', function() {
+        // Fade in the content
+        document.body.style.opacity = '1';
+    
+        // Add inverted class after a delay
+        setTimeout(function() {
+            document.body.classList.add('inverted');
+        }, 2000); // Adjust the delay (in milliseconds) as needed
+    });
+    
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+    
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+          panel.style.maxHeight = null;
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        } 
+      });
+    }
+    
+    document.addEventListener("DOMContentLoaded", function() {
+            // Function to generate a random shade of green in hexadecimal format
+            function getRandomGreenColor() {
+                var greenValue = Math.floor(Math.random() * 256);
+                var greenHex = greenValue.toString(16);
+                if (greenHex.length < 2) {
+                    greenHex = "0" + greenHex;
+                }
+                var color = "#00" + greenHex + "00";
+                return color;
+            }
+
+            // Select all elements with the class "change-color"
+            var elements = document.querySelectorAll('.change-color');
+
+            // Loop through each element and add event listeners
+            elements.forEach(function(element) {
+                element.addEventListener('mouseover', function() {
+                    var randomGreenColor = getRandomGreenColor();
+                    document.body.style.backgroundColor = randomGreenColor;
+                });
+
+                element.addEventListener('mouseout', function() {
+                    document.body.style.backgroundColor = '#2a2a2a'; // Reset to white
+                });
+            });
+        });
+
+    </script>
+    <!--menu-->
+    <button class="menu-toggle"><a href="menu.html">&#9776;</a></button>
+    <center><h1>about this project</h1></center>
+    <p class="large-text">this project was first initiated by cierra michele peters in 2019, and concluded in 2021, as part of the exhibition, "Combahee's Radical Call: Black Feminisms (Re)Awaken Boston."
+    the companion website, "Our Mother's Gardens," was named after the 1983 collection of essays, In Search of Our Mothers' Gardens: Womanist Prose written by Alice Walker. 
+    it served as a reading room, reimagined virtually in response to the COVID-19 pandemic and subsequent lockdown orders.
+    
+    <br><br>
+
+    this revised website, <i>Crosscurrents</i>, draws inspiration from Black Modernist and Transatlantic feminist histories; 
+    echoing the ethos of its previous iteration while reimagining and expanding upon its themes.
+
+    <br><br>
+
+    on the <a href="resources.html">resources page</a>, you will find the full catalogue of over 125 books, essays, videos, documentaries and texts found in the orginial exhibition.
+    </p>
+    <hr>
+  colophon: this website was designed by cierra michele peters // the original research for this website was led by cierra michele peters, and supported by arielle grey and delande justinvil. we are indebted to the work of the people named in our contributors section, as well as those who have worked in the space of redistribution, circulation, and counter-institutions building before and alongside us like Biphena Yahwon, Kandis Williams, Jovanna Jones, OlaRonke, Ra Malika Imhotep, and many, many others.
+  <br><hr>
+</body>
+</html>

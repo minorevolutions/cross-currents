@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <title>cross-currents | counter-fictions</title> 
+    <link rel="stylesheet" href="our mothers gardens.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+    <script>document.addEventListener('DOMContentLoaded', function() {
+        // Fade in the content
+        document.body.style.opacity = '1';
+    
+        // Add inverted class after a delay
+        setTimeout(function() {
+            document.body.classList.add('inverted');
+        }, 500); // Adjust the delay (in milliseconds) as needed
+    });
+    
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+    
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.maxHeight) {
+          panel.style.maxHeight = null;
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        } 
+      });
+    }
+</script>
+<style>
+    body {
+    margin: 50 !important;
+    margin-right: 20px;
+    padding: 20 !important;
+    height: 100%;
+    text-align: center;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    .vertical-text {
+        writing-mode: vertical-rl; /* Vertical writing mode from right to left */
+        text-orientation: mixed; /* Allows mixed horizontal and vertical text */
+        white-space: nowrap; /* Ensures the text stays on a single line */
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-size: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .vertical-right {
+            writing-mode: vertical-lr;
+            text-orientation: mixed;
+            font-size: 30px;
+            white-space: nowrap;
+            position: fixed; /* Fixes the text position */
+            top: 50%; /* Moves the text vertically to the middle of the page */
+            right: 0; /* Aligns the text to the right side of the page */
+            transform: translate(50%, -50%); /* Adjusts the position to the center */
+        }
+
+        .horizontal-bottom {
+            writing-mode: horizontal-tb; /* Horizontal writing mode */
+            text-orientation: mixed; /* Allows mixed horizontal and vertical text */
+            white-space: nowrap; /* Ensures the text stays on a single line */
+            font-size: 30px;
+            position: fixed; /* Fixes the text position */
+            bottom: 60px; /* Aligns the text to the bottom of the page */
+            left: 50%; /* Moves the text to the horizontal center */
+            transform: translateX(-50%); /* Centers the text horizontally */
+            margin-top: 20px; /* Adds some space between the text and the bottom of the page */
+}
+
+.centered-box {
+    padding: 5px;
+    border: 0px solid black;
+    width: 700px;
+    height: 400px;
+    text-align: justify;
+    font-size: 25px;
+    position: left;
+    top: 20%;
+    left: 50%;
+
+}
+</style>
+<center>these are counter-fictions to that project<div style="text-align: left;"><button class="menu-toggle"><a href="index.html">&#9638;</a></button>
+</div></center>
+<div class="vertical-text">fact is simply fiction endorsed by state power</div>
+<div class="centered-box"><small><a href="https://youtu.be/YGxZQ3Py4-A?si=wnmj8xb_JSc5bmr6&t=2118"><center>a conversation between friends</center></a><b><br>authur jafa:</b> one of the things you are contending with is this question of narration. how we create narratives, what narratives are official narratives, illigitimate or legitimate. [...] speak to that a little bit.
+    <br><br>
+    <b>saidiya hartman:</b> there's so much in that. and i think that there are different things that are at stake. with scenes [of subjection], 
+    i remember someone said, "you give an enslaved voice the same authority that you give foucault." yeah. 
+    it's a critical perspective on this worlding project. how do you reveal the plurailty of ideas and thoughts. 
+    morrison makes this distinction between fact and truth. there are all of these kind of social forces that go into the production of fact. 
+    and often fact, is simply fiction endorsed with state power. 
+    before they had genetic testing, you could look through old issues of Ebony Magazine and see thomas jefferson's grandchildren and great-grand children.
+    we always knew what the truth was, even in the absence of certain kinds of evidence or "fact."
+    <b>i think the difference between fiction and non-fiction has everything to do with power.
+    and <a href="https://monoskop.org/images/4/43/Foucault_Michel_Discipline_and_Punish_The_Birth_of_the_Prison_1977_1995.pdf">who has the power and authority to advance truth claims.</a> who has the power and authority to make certain statements about the world
+    that need be attended to. [...] there are fictions that the state need produce in order to conduct the work of discipline and punishment.
+    <a href="https://edisciplinas.usp.br/pluginfile.php/7964209/mod_resource/content/0/Hartman-Wayward%20Lives%2C%20Beautiful%20Experiments_%20Intimate%20Histories%20of%20Social%20Upheaval.pdf">these are counter-fictions to that project.</a></b>
+    <br>
+</small>
+</div>
+</body>

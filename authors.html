@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <link rel="stylesheet" href="our mothers gardens.css">
+<title>cross-currents | about</title> 
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<button class="menu-toggle"><a href="index.html">&#9638;</a></button>
+<center><p class="largest-text">Cross/Currents</p></center>
+<hr>
+<center><p class="largest-text" text-align="justify" id="names">Authors</p></center>
+   <hr>
+  <!--grid-->
+  <div class="grid">
+    <div class="box" id="box1">
+        <div class="name">Abeni Jones</div>
+        <div class="bio" id="bio1">Abeni Jones is a trans woman of color writer, editor, and educator based in California. She is currently the managing editor of PushBlack, ​​the nation's largest non-profit media organization for Black Americans. <a href="https://muckrack.com/abeni-jones/articles" target="_blank">Learn More</a></div>
+    </div>
+    <div class="box" id="box9">
+        <div class="name">Akwugo Emejulu</div>
+        <div class="bio" id="bio9">Akwugo Emejulu is Professor of Sociology at the University of Warwick. Her research interests include the political sociology of race, class and gender and women of colour's grassroots activism in Europe and the United States.</div>
+    </div>
+    <div class="box" id="box2">
+        <div class="name">bell hooks</div>
+        <div class="bio" id="bio2">bell hooks (1952-2021) was an American scholar and activist whose work examined the connections between race, gender, and class.</div>
+    </div>
+    <div class="box" id="box3">
+        <div class="name">Claudia Jones</div>
+        <div class="bio" id="bio3">Claudia Vera Jones (1915-64) was a Triniadian journalist, Communist, and activist who worked in the United States and England. Jones was exiled to the UK in 1955, where she continues her fight for social and economic justice. <a href="https://www.blackpast.org/african-american-history/jones-claudia-1915-1964/" target="_blank">Learn more.</a></div>
+        </div>
+        <div class="box" id="box5">
+            <div class="name">Christina Sharpe</div>
+            <div class="bio" id="bio5">Christina Sharpe is a writer, Professor, and Tier 1 Canada Research Chair in Black Studies in the Humanities at York University in Toronto.</div>
+        </div>
+    <div class="box" id="box4">
+        <div class="name">Combahee River Collective</div>
+        <div class="bio" id="bio4">The Combahee River Collective (1974-80) was a Black Feminist Lesbian organization that was active between 1974 and 1980. <a href="https://www.wbur.org/news/2019/06/10/boston-combahee-river-collective-intersectional-black-feminism" target="_blank">Learn more.</a></div>
+    </div>
+    <div class="box" id="box7">
+        <div class="name">Marquis Bey</div>
+        <div class="bio" id="bio7">Dr. Marquis Bey (they/them, or any pronoun)* completed a PhD in English at Cornell University in May 2019 and is currently Professor of Black Studies, Gender and Sexuality Studies, and English, and core faculty in Critical Theory, at Northwestern University.</div>
+    </div>
+    <div class="box" id="box6">
+        <div class="name">Roderick Ferguson</div>
+        <div class="bio" id="bio6">Roderick A. Ferguson is professor of Women’s, Gender, and Sexuality Studies. He is the author of many books, including Aberrations in Black: Toward a Queer of Color Critique (University of Minnesota, 2004). </div>
+    </div>
+    <div class="box" id="box8">
+        <div class="name">Saidiya Hartman</div>
+        <div class="bio" id="bio8">Saidiya Hartman was born and raised in New York City. She is a Professor in the Department of English and Comparative Literature at Columbia University. She has been a Cullman Fellow at the New York Public Library, a Fulbright Scholar in Ghana, a Whitney Oates Fellow at Princeton University, and a Rockefeller Fellow at Brown University.</div>
+    </div>
+    <div class="box" id="box10">
+        <div class="name">Toni Morrison</div>
+        <div class="bio" id="bio10">Toni Morrison was a Nobel Prize- and Pulitzer Prize-winning novelist, editor and professor. Her novels are known for their epic themes, exquisite language and richly detailed African American characters who are central to their narratives. Morrison receiving the Presidential Medal of Freedom in 2012.</div>
+    </div>
+    </div>
+</div>
+<hr>
+<center><p class="largest-text" id="about1">About This Project</p></center>
+<hr>
+<p class="large-text">this project was first initiated by cierra michele peters in 2019, and concluded in 2021, as part of the exhibition, "Combahee's Radical Call: Black Feminisms (Re)Awaken Boston."
+    the companion website, "Our Mother's Gardens," was named after the 1983 collection of essays, In Search of Our Mothers' Gardens: Womanist Prose written by Alice Walker. 
+    it served as a reading room, reimagined virtually in response to the COVID-19 pandemic and subsequent lockdown orders.
+    
+    <br><br>
+
+    this revised website, <i>Crosscurrents</i>, draws inspiration from Black Modernist and Transatlantic feminist histories; 
+    echoing the ethos of its previous iteration while reimagining and expanding upon its themes.
+
+    <br><br>
+
+    on the <a href="resources.html">resources page</a>, you will find the full catalogue of over 125 books, essays, videos, documentaries and texts found in the orginial exhibition.
+    </p>
+    <hr>
+  <p class="medium-text"  id="colophon">liner notes: this website was designed by cierra michele peters // the original research for this website was led by cierra michele peters, and supported by arielle grey and delande justinvil. // we are indebted to the work of the people named in our contributors section, as well as those who have worked in the space of redistribution, circulation, and counter-institutions building before and alongside us like Biphena Yahwon, Kandis Williams, Jovanna Jones, OlaRonke, Ra Malika Imhotep, and many, many others.</p>
+  <br>
+  <hr>
+
+
+<script>
+console.log("Script is running");
+
+document.addEventListener("DOMContentLoaded", function() {
+    var boxes = document.querySelectorAll('.box');
+
+    boxes.forEach(function(box) {
+        var name = box.querySelector('.name');
+        var bio = box.querySelector('.bio');
+
+        // Add event listener for mouseover
+        box.addEventListener('mouseover', function() {
+            // Hide the name
+            name.style.display = 'none';
+            // Show the bio
+            bio.style.display = 'block';
+        });
+
+        // Add event listener for mouseout to revert changes
+        box.addEventListener('mouseout', function() {
+            // Show the name
+            name.style.display = 'block';
+            // Hide the bio
+            bio.style.display = 'none';
+        });
+    });
+});
+
+
+document.addEventListener('DOMContentLoaded', function() {
+  // Fade in the content
+  document.body.style.opacity = '1';
+
+  // Add inverted class after a delay
+  setTimeout(function() {
+      document.body.classList.add('inverted');
+  }, 2000);
+});
+
+// for hover
+document.addEventListener("DOMContentLoaded", function() {
+            var boxes = document.querySelectorAll('.box');
+
+            boxes.forEach(function(box) {
+                // Add event listener for mouseover
+                box.addEventListener('mouseover', function() {
+                    // Generate random color
+                    var randomColor = getRandomColor();
+                    // Apply the random color to the box background
+                    box.style.backgroundColor = randomColor;
+                });
+
+                // Add event listener for mouseout to reset color
+                box.addEventListener('mouseout', function() {
+                    // Reset background color to transparent
+                    box.style.backgroundColor = 'transparent';
+                });
+            });
+
+            // Function to generate a random color in hexadecimal format
+            function getRandomColor() {
+                var letters = '0123456789ABCDEF';
+                var color = '#';
+                for (var i = 0; i < 6; i++) {
+                    color += letters[Math.floor(Math.random() * 16)];
+                }
+                return color;
+            }
+        });
+    
+
+
+
+</script>
+</body>
+</html>
